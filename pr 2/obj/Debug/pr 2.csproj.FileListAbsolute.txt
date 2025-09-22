@@ -1,0 +1,19 @@
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2.csproj.AssemblyReference.cache
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\MainWindow.g.cs
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\App.g.cs
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2_MarkupCompile.cache
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2_MarkupCompile.lref
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\bin\Debug\pr 2.exe.config
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\bin\Debug\pr 2.exe
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\bin\Debug\pr 2.pdb
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\bin\Debug\ClassLibrary1.dll
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\bin\Debug\ClassLibrary1.pdb
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\MainWindow.baml
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2.g.resources
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr_2.Properties.Resources.resources
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2.csproj.GenerateResource.cache
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2.csproj.CoreCompileInputs.cache
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2.csproj.Up2Date
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2.exe
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2.pdb
+C:\Users\Harisova_AV\source\repos\pr 2\pr 2\obj\Debug\pr 2.exe.config
